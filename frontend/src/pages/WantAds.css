@@ -1,0 +1,61 @@
+.want-ads-page {
+  padding: 20px 0;
+}
+
+.want-ad-item {
+  margin-bottom: 16px;
+}
+
+.want-ad-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.want-ad-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.publish-time {
+  font-size: 12px;
+  color: #999;
+}
+
+.want-ad-body {
+  padding: 16px 0;
+}
+
+.want-ad-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.want-ad-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.want-ad-price {
+  font-size: 14px;
+  color: #666;
+}
+
+.want-ad-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+  color: #999;
+  font-size: 12px;
+}

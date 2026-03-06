@@ -1,0 +1,60 @@
+.notifications-page {
+  padding: 20px 0;
+}
+
+.notification-item {
+  transition: background-color 0.3s;
+}
+
+.notification-item:hover {
+  background-color: #f5f5f5;
+}
+
+.notification-item.unread {
+  background-color: #e6f7ff;
+}
+
+.notification-content {
+  display: flex;
+  width: 100%;
+  gap: 16px;
+}
+
+.notification-icon {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.notification-body {
+  flex: 1;
+}
+
+.notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.notification-type {
+  font-size: 12px;
+  color: #1890ff;
+  font-weight: 500;
+}
+
+.notification-time {
+  font-size: 12px;
+  color: #999;
+}
+
+.notification-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.notification-text {
+  color: #666;
+  margin: 0;
+}

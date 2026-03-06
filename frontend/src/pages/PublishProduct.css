@@ -1,0 +1,42 @@
+.publish-product-page {
+  padding: 20px 0;
+}
+
+.publish-card {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.steps-action {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.confirm-info p {
+  margin-bottom: 12px;
+  line-height: 1.8;
+}
+
+.publish-tips {
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+  border-radius: 4px;
+  padding: 16px;
+}
+
+.publish-tips h4 {
+  margin-bottom: 12px;
+  color: #52c41a;
+}
+
+.publish-tips ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.publish-tips li {
+  margin-bottom: 8px;
+  color: #666;
+  line-height: 1.6;
+}
